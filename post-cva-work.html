@@ -1,0 +1,31 @@
+---
+layout: simple
+title: post-CVA work
+heading: post-CVA work
+nav:
+  - {label: home, href: undrian_singular_art_furniture_sculpture_poems_songs_movies.html}
+---
+{%- comment -%}
+The list comes from _data/post_cva_work.yml (one line per piece, his own filenames).
+To add a piece: put the picture in the post-cva-work folder and add a line to that file.
+A picture found in the post-cva-work folder is shown from the site; any other is shown from his Google Drive.
+{%- endcomment -%}
+{%- capture here %}{% for f in site.static_files %}{% if f.path contains '/post-cva-work/' %}|{{ f.name }}{% endif %}{% endfor %}|{% endcapture %}
+<div class="gallery">
+{%- for w in site.data.post_cva_work.work %}
+{%- capture me %}|{{ w.file }}|{% endcapture %}
+{%- if here contains me %}{% capture full %}post-cva-work/{{ w.file | uri_escape | replace: '&', '%26' }}{% endcapture %}{% assign thumb = full %}
+{%- else %}{% capture full %}https://drive.google.com/file/d/{{ w.drive }}/view{% endcapture %}{% capture thumb %}https://drive.google.com/thumbnail?id={{ w.drive }}&amp;sz=w800{% endcapture %}{% endif %}
+<figure><a href="{{ full }}">
+{%- if w.kind == 'image' %}<img src="{{ thumb }}" alt="{{ w.title | escape }}" loading="lazy" referrerpolicy="no-referrer">
+{%- else %}<img src="https://drive.google.com/thumbnail?id={{ w.drive }}&amp;sz=w800" alt="{{ w.title | escape }}" loading="lazy" referrerpolicy="no-referrer">{% endif -%}
+</a><figcaption>{{ w.title }}</figcaption></figure>
+{%- endfor %}
+</div>
+
+<h2>Writing</h2>
+<ul class="docs">
+{%- for w in site.data.post_cva_work.writing %}
+<li><a href="https://drive.google.com/file/d/{{ w.drive }}/view">{{ w.title }}</a></li>
+{%- endfor %}
+</ul>

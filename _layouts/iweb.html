@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+<div class="page">
+<main class="canvas" style="--H:{{ page.height }}">
+{{ content }}
+</main>
+<footer class="foot">
+{%- for b in page.nav %}{% if b.label == 'home' %}
+<a class="home" href="{{ b.href }}"><img src="{{ '/assets/logo.jpg' | relative_url }}" alt=""><span>home</span></a>
+{%- endif %}{% endfor %}
+{%- if page.footer_text %}<span class="ftext">{{ page.footer_text }}</span>{% endif %}
+<span class="btns">
+{%- for b in page.nav %}{% unless b.label == 'home' %}<a class="b b-{{ b.label }}" href="{{ b.href }}">{{ b.label }}</a>{% endunless %}{% endfor %}
+</span>
+</footer>
+</div>
+</body>
+</html>

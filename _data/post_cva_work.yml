@@ -1,0 +1,149 @@
+# Your dad's post-CVA work, from his Drive folder "post-CVA work".
+# Each entry: title (his filename without the number), file (his filename).
+# If a file with that name is in the post-cva-work folder of this site it is shown from there;
+# otherwise it is shown from Google Drive using the drive id.
+work:
+  - {n: 248, title: "yelloweye", file: "248 yelloweye.jpg", kind: image, drive: 13VZL9LmFGBmgiOAKxOxvlsIakbIZmq-M}
+  - {n: 246, title: "bananaman", file: "246 bananaman.jpg", kind: image, drive: 1f6LAkYEInFELT3pyNrfORnVR4exy3g_S}
+  - {n: 242, title: "after life", file: "242 after life.jpg", kind: image, drive: 1CHpDm-jV9a-oRW4DEeYfEm5swg08Qnqt}
+  - {n: 240, title: "silicon valley implant", file: "240 silicon valley implant.jpg", kind: image, drive: 1kBLBOYQiUvR-ab7oa81XlK9-t7uHZztC}
+  - {n: 238, title: "fontlight", file: "238 fontlight.jpg", kind: image, drive: 192ZEflybAUYgmU76xRsfEx-Yg7mFdx_p}
+  - {n: 236, title: "NYC Waltz", file: "236 NYC Waltz.jpg", kind: image, drive: 1n8DW14pSjKWmcHHjtYUqVWNOcFemCn1B}
+  - {n: 234, title: "plyon", file: "234 plyon.jpg", kind: image, drive: 1iOffXMmfS6uAgiBwNpCSfJwW87P8y5UJ}
+  - {n: 232, title: "last stand", file: "232 last stand.jpg", kind: image, drive: 1JeVtlkUAXYMQI4Ynt_6eZve8Yv57FpjV}
+  - {n: 230, title: "stijl light 2", file: "230 stijl light 2.jpg", kind: image, drive: 1pwIzELQy3cN1rB4s5UTnnNmqAeXMWTEr}
+  - {n: 228, title: "beast table", file: "228 beast table.jpg", kind: image, drive: 1uhNKPPtWDFkdhaSKt2NXNA4x7GfCZM6S}
+  - {n: 226, title: "Carrie's scrappy goat", file: "226 Carrie's scrappy goat.jpg", kind: image, drive: 1vWhjA9HLsTfzPCK5I69D7yMyhgrwByDh}
+  - {n: 224, title: "deck bench", file: "224 deck bench.jpg", kind: image, drive: 1cRWuhZVZXPeJrPYiSRbe1ey35XqbVZZn}
+  - {n: 222, title: "Art Ascending a Striarcase", file: "222 Art Ascending a Striarcase.jpg", kind: image, drive: 1ylU-84kOF5bvj7euPwee9ybKMXo_W5yT}
+  - {n: 220, title: "Cloud Wizard night light", file: "220 Cloud Wizard night light.jpg", kind: image, drive: 1bu5_BqBc6iCFywBxJBqDgUn6Ef-fMZzx}
+  - {n: 218, title: "November table", file: "218 November table.jpg", kind: image, drive: 1KKfweN_ai8LF6TNua3Kfz6QpcF3IdzVB}
+  - {n: 216, title: "quarter moon night tables", file: "216 quarter moon night tables.jpg", kind: image, drive: 1IRsgVdZyyLB3tP5tFEqRIyI1HQ9Gxnvl}
+  - {n: 214, title: "AAAS painted", file: "214 AAAS painted.jpg", kind: image, drive: 1IO4L2LdFnn7jmfOTJE3A28uqBHgik6_k}
+  - {n: 212, title: "(in process) art ascending a staircase", file: "212 (in process) art ascending a staircase.jpg", kind: image, drive: 1SCGE0DgpsPurJK8aW3YoxgfCQz8BqZW6}
+  - {n: 210, title: "Julie's Wave", file: "210 Julie's Wave.jpg", kind: image, drive: 1O-0_SnkrkEso6TUpKl2rVEc5oII4rrEV}
+  - {n: 208, title: "splashback & loon sconce", file: "208 splashback & loon sconce.jpg", kind: image, drive: 1-5WLXekN-JicxRJ_mfnkyHTWVdJH8GTw}
+  - {n: 207, title: "BA3 pendants", file: "207 BA3 pendants.jpg", kind: image, drive: 1kx8wHxvTbY20pWtpTRjgCC_aHmTjE6-C}
+  - {n: 206, title: "backsplash & pendants", file: "206 backsplash & pendants.jpg", kind: image, drive: 1JdmRvVpCpwlK84O3uAie0YimfqeznzGI}
+  - {n: 204, title: "elementable in situ", file: "204 elementable in situ.jpg", kind: image, drive: 1JRa1kmV_Gml8rbu4DmiaGXTlfDeL0TJp}
+  - {n: 202, title: "elementable mandala", file: "202 elementable mandala.jpg", kind: image, drive: 19mhTZUiGdzWO3dVAAifsHJGKjqgSQAaB}
+  - {n: 200, title: "bathroom pendant light shades", file: "200 bathroom pendant light shades.jpg", kind: image, drive: 1mDCvGF8lhynSlyRmqwEjcPvS35ipdqNQ}
+  - {n: 198, title: "fallow", file: "198 fallow.jpg", kind: image, drive: 1AaM-3JpKP3l9_e0xg-8wE6pMbmsyf3w7}
+  - {n: 196, title: "stepstool", file: "196 stepstool.jpg", kind: image, drive: 1IlkczwKALEh7cyWBOZZj0ADVoNvHf8Jm}
+  - {n: 194, title: "bayfront 9 year anniversary", file: "194 bayfront 9 year anniversary.jpg", kind: image, drive: 1hz5zovE1gLLPLO8rbfxhHfF4VulBf29U}
+  - {n: 192, title: "tikitako", file: "192 tikitako.jpg", kind: image, drive: 1khbrW65EQ9U0DIpeN0ukqWlVvIIwAuuk}
+  - {n: 190, title: "children's rhyme", file: "190 children's rhyme.jpg", kind: image, drive: 1qq02hSGyZqZ1pYtjnqt76zPYueh9DxoU}
+  - {n: 188, title: "holie of holies", file: "188 holie of holies.jpg", kind: image, drive: 1Pm1rAsdr2ON1VJq9jve65L7orGhxqxux}
+  - {n: 186, title: "babygate", file: "186 babygate.jpg", kind: image, drive: 1K1ccrqc7ceWbIghjYFR3WCzV-he7OJmW}
+  - {n: 185, title: "green snake", file: "185 green snake.jpg", kind: image, drive: 1IRvxQNGHGEe6Glv0XxnF7k0B8QSXyJOe}
+  - {n: 182, title: "high chair for Leo", file: "182 high chair for Leo.jpg", kind: image, drive: 1f9iXCAtGtqyfAKOI9KFvp1NP_wQy8OOL}
+  - {n: 180, title: "handles", file: "180 handles.jpg", kind: image, drive: 1ty_z2nc0VK9hZtf0tVOFBxagJQ3HgIme}
+  - {n: 178, title: "night table", file: "178 night table.jpg", kind: image, drive: 1XHuDzpZaxfdJ3Wyc0Og2YKpGtfyIoV8b}
+  - {n: 176, title: "p's&q's", file: "176 p's&q's.jpg", kind: image, drive: 1Z2QnM3MKcQUfA_P8dG11-v_4RNdwisyb}
+  - {n: 174, title: "shop door overhang", file: "174 shop door overhang.png", kind: image, drive: 1b99jDDNV4lz7ToMKFQ6ejGfg9LvmkWw8}
+  - {n: 172, title: "handrail", file: "172 handrail.jpg", kind: image, drive: 1-HHuD27RATgfVuOkNxDnqrJgsgeF_Cn7}
+  - {n: 170, title: "ca-y2k", file: "170 ca-y2k.jpg", kind: image, drive: 1j1E5IaQIILD3oXQJuGTSsVtNpuMVnwFj}
+  - {n: 168, title: "compost bin", file: "168 compost bin.jpg", kind: image, drive: 1BNhmKw5YE-gvC9PrkNp6Ez8gr6UjipOK}
+  - {n: 166, title: "leggie 13 lion 4 leo", file: "166 leggie 13 lion 4 leo .jpg", kind: image, drive: 1yAWx7FZV6fekUrVvHZ0spSKDG-vi4cOH}
+  - {n: 164, title: "booth", file: "164 booth.jpg", kind: image, drive: 1ioRd6KNLY-jzet1q8I4ZeSSh6Uny9imW}
+  - {n: 162, title: "dog park shadolier", file: "162 dog park shadolier.jpg", kind: image, drive: 14HKRmvIR4YzjDqNd5wTYFIVovBI9Lb64}
+  - {n: 160, title: "leggies 4 wiggles", file: "160 leggies 4 wiggles.jpg", kind: image, drive: 1_V_Mczku5GswEabL4-9xT_qQ5uLDTb62}
+  - {n: 158, title: "lake life", file: "158 lake life.jpg", kind: image, drive: 1QtvjN-1T-LG3nmKxU6FsW9Zb9fV3In-p}
+  - {n: 156, title: "casco screen", file: "156 casco screen.jpg", kind: image, drive: 1VgYmjAojCqu3ihc4BU6qNssj_qW5kkQ2}
+  - {n: 154, title: "foyer dining room doors", file: "154 foyer dining room doors .JPG", kind: image, drive: 1ay_KMwIdC53sYMx6CW5TbIhfteXDHw_N}
+  - {n: 152, title: "audience", file: "152 audience.JPG", kind: image, drive: 1ARIE6K7mTd0UC99x_nN6LQBk9Bsl8XkW}
+  - {n: 150, title: "front hallway door", file: "150 front hallway door.JPG", kind: image, drive: 1r83QlsfDUu8u8QbNyVaUqzPcTzal2zRd}
+  - {n: 148, title: "mix'n'match", file: "148 mix'n'match.JPG", kind: image, drive: 1DN1E1MCET_BkPmtbimId67QzjrywGl-M}
+  - {n: 146, title: "KCMO", file: "146 KCMO.JPG", kind: image, drive: 1d5QAhSAJUEzGf9BJkcJ1VjBkILP78RiR}
+  - {n: 144, title: "bestiary for Renate Li", file: "144 bestiary for Renate Li.pdf", kind: pdf, drive: 17iXspM78mQFMgF57linIRcXm-Xtb8whU}
+  - {n: 142, title: "shade garden bench", file: "142 shade garden bench.JPG", kind: image, drive: 19SMVW2zMCFSAE4BiJ112t4bXs_5qgRIt}
+  - {n: 140, title: "1185", file: "140 1185.JPG", kind: image, drive: 13Vemtt9BKPCs_n7NOX1z7CvwuFkP1X0w}
+  - {n: 138, title: "1978", file: "138 1978.JPG", kind: image, drive: 1eJ0qw8EOeJhjhcr0Kg3mTNE6dFqgsmEx}
+  - {n: 136, title: "irony bored", file: "136 irony bored.JPG", kind: image, drive: 1bDZo7osnyxC1ZkDVf8NuWtWwq0UBOB7S}
+  - {n: 134, title: "MBA mirror", file: "134 MBA mirror.JPG", kind: image, drive: 1QQwXa1l72SkrbaDAOzp4yOCd6gQpP_h-}
+  - {n: 132, title: "mini-chairfiction", file: "132 mini-chairfiction.M4V", kind: video, drive: 1gJWFmLfrIMP-vOQP6Y8gqzbkVkKFhV3b}
+  - {n: 130, title: "threescore", file: "130 threescore.pdf", kind: pdf, drive: 18JCarcdQHG1WmdqGdrtxMRkhW9QDlzc1}
+  - {n: 128, title: "corner bath", file: "128 corner bath.pdf", kind: pdf, drive: 1GduXA3G8mpAGOioUE0c7wRBZM-U1dvHM}
+  - {n: 126, title: "alewives", file: "126 alewives.jpg", kind: image, drive: 1HruJ4fCVvyg7VfjZtPEn2FtnPSkdJAYB}
+  - {n: 125, title: "takostar", file: "125 takostar.gif", kind: image, drive: 1GjdCZpnBmJkL2ziCWLJ_Xp_MZRcLaALI}
+  - {n: 124, title: "takostar xmas", file: "124 takostar xmas.jpg", kind: image, drive: 1-4vEq1aitGIt6OtkNZ2FEdcThEtQukF4}
+  - {n: 122, title: "thumbs", file: "122 thumbs.jpg", kind: image, drive: 1JPGzXue4ZRCtI8J82hDWwG7xXrLIPE9v}
+  - {n: 120, title: "mirror with sconce", file: "120 mirror with sconce.png", kind: image, drive: 1wddiMyeQv-SeGfrajwfUgVrmpLTlKmFu}
+  - {n: 118, title: "oak garland", file: "118 oak garland.jpg", kind: image, drive: 10d-SkGEAflJEF76lfl8mgjpncvrN6lhm}
+  - {n: 116, title: "rounty", file: "116 rounty.pdf", kind: pdf, drive: 1YfvKQpDk0-Wh_dHkILhyT_16sQlvYeZc}
+  - {n: 114, title: "cavex", file: "114 cavex.pdf", kind: pdf, drive: 1jR61gpSY77ZP0xKRgSuOV4zLtlHC1eC7}
+  - {n: 112, title: "loonwolf", file: "112 loonwolf.pdf", kind: pdf, drive: 11zNedLA-M-tHKpHnJ7d4FFHoBo-zOeLK}
+  - {n: 110, title: "entangle", file: "110 entangle.pdf", kind: pdf, drive: 1xlpGQif8svMtQv9ytXX3l6kYTS5UJJkF}
+  - {n: 108, title: "pentangle", file: "108 pentangle.pdf", kind: pdf, drive: 1N9Ji5nByAQZh1pgy2miCPqSCOrmvNSZi}
+  - {n: 106, title: "beech", file: "106 beech.pdf", kind: pdf, drive: 1VJT2CzU1uQb57_XXRc6IQADQPnnKAnOE}
+  - {n: 104, title: "blake", file: "104 blake.jpg", kind: image, drive: 1tzd2BSCO1P58UYEQjsxs1-ogS6-eyRaL}
+  - {n: 102, title: "hornet nest 2", file: "102 hornet nest 2.JPG", kind: image, drive: 1abLM4eY8fLN7D_lN6S-Pv71oWpkFQNP7}
+  - {n: 100, title: "closet rod", file: "100 closet rod.jpg", kind: image, drive: 14662ddzbYVk0-AB9xxbrp32v2mdf51oW}
+  - {n: 98, title: "curved bookcase stairs foyer", file: "98 curved bookcase stairs foyer.JPG", kind: image, drive: 1qcbcZ6wyxH9vI8N7mNClzHJV_-Mb-xwV}
+  - {n: 96, title: "sistine", file: "96 sistine.JPG", kind: image, drive: 1Kq3xyb6DUvQUKjxcpugjJLtjJGuLkl3t}
+  - {n: 94, title: "rooted", file: "94 rooted.JPG", kind: image, drive: 1c9I-8FUGqmV3MfukpcRK2NB3L5e5dQGu}
+  - {n: 92, title: "obelisk", file: "92 obelisk.JPG", kind: image, drive: 1g4WjxbL8py4_CFYU16ewb3HophIozaoR}
+  - {n: 90, title: "clenching hands", file: "90 clenching hands.JPG", kind: image, drive: 1PAnnPzAq3tm4_kMvi7W4LjtHzN6LQvky}
+  - {n: 86, title: "sticks and stones", file: "86 sticks and stones.JPG", kind: image, drive: 10xCQYyKD7TN6Lwj7Q1wuTVLWJKwB5tad}
+  - {n: 84, title: "glade night table", file: "84 glade night table.JPG", kind: image, drive: 1UdJop-e71PhpGquHm_TWndIwBXi9YQwI}
+  - {n: 82, title: "saw wood", file: "82 saw wood.JPG", kind: image, drive: 19iuuPM7ZIvgx6q89RoMssiPFtOe5TmCC}
+  - {n: 80, title: "wet dream", file: "80 wet dream.JPG", kind: image, drive: 1j7TNwNIuKiGnls6JD11WdJpAyN4EX9My}
+  - {n: 76, title: "coffee table", file: "76 coffee table.JPG", kind: image, drive: 1nYQ5D8Hn1e_0s665r2LQU1vSTvAIiaC5}
+  - {n: 74, title: "blue end table", file: "74 blue end table.JPG", kind: image, drive: 1qgH0ZObbqdm8Jp3Ywc1c59GBvb5vB0_H}
+  - {n: 72, title: "red end table", file: "72 red end table.JPG", kind: image, drive: 1XIx0j53tPehQVUUL5vZNh0jYhT0k0vyM}
+  - {n: 54, title: "skate", file: "54 skate.JPG", kind: image, drive: 1CZlNkx4ZkVwA9Si8GleVW1Nh-jEGC9ql}
+  - {n: 52, title: "bored&stroked", file: "52 bored&stroked.JPG", kind: image, drive: 1hQ3a6NXEEC0_rGGNZBkQZphoTmJyiNjh}
+  - {n: 50, title: "greenwood", file: "50 greenwood.JPG", kind: image, drive: 1ZFdcoy9njktsgszzUv7KofFXknXCY2lP}
+  - {n: 48, title: "hook", file: "48 hook.JPG", kind: image, drive: 1ibQoPYz2GAlXQ0fte5m34IHJzyEr0djj}
+  - {n: 46, title: "mothra", file: "46 mothra.JPG", kind: image, drive: 12AX4opdD762-qblHKp55GGRmI3U5rUTn}
+  - {n: 44, title: "caput", file: "44 caput.JPG", kind: image, drive: 1Zuf4p6trpvIiJgGzAZAf3NHRPzGl8Qd-}
+  - {n: 42, title: "birds", file: "42 birds.JPG", kind: image, drive: 1P0ioD1BSNE3xYn3CjIv_iNrcbJTCSimP}
+  - {n: 40, title: "red fish blue fish", file: "40 red fish blue fish.JPG", kind: image, drive: 1msp9xdSq_CSW4trQ6B6qYKdsUAwNjEIp}
+  - {n: 38, title: "shelf", file: "38 shelf.JPG", kind: image, drive: 1yLEnHoxxdQ4jZ1o5vOyszcaF7GwfVvZb}
+  - {n: 36, title: "tangy rear", file: "36 tangy rear.JPG", kind: image, drive: 134io2l5LJxY-MlwcoMMzL7XE0hzlcTBE}
+  - {n: 35, title: "tangy", file: "35 tangy.JPG", kind: image, drive: 145Vu6JE8j6d1fVPsylRIXjfHATI0fpS2}
+  - {n: 32, title: "five stools", file: "32 five stools.JPG", kind: image, drive: 1MmjVURkJ_xrUW38rnAf769qjJmd8OI9q}
+  - {n: 30, title: "meconium", file: "30 meconium.JPG", kind: image, drive: 1d_AERMKlFEyGb0JLOKGjVxggSdt2Man6}
+  - {n: 29, title: "stool4", file: "29 stool4.JPG", kind: image, drive: 1IvX23zSAhQFyCZpTLvI3v-L-5-YdW_Ka}
+  - {n: 27, title: "stool4 fail", file: "27 stool4 fail.JPG", kind: image, drive: 1ew7YzcUsqrI60WfwL1blw7N-UDe8jWHD}
+  - {n: 24, title: "stool3", file: "24 stool3.JPG", kind: image, drive: 1vvH1yihW7HdM-NdIgT6OWS1UFr4Ti8H3}
+  - {n: 22, title: "stool2", file: "22 stool2.JPG", kind: image, drive: 1p5BVDm9fRVxfJmmUugjMTrF8LnaIteBR}
+  - {n: 20, title: "stool1", file: "20 stool1.JPG", kind: image, drive: 1hdt7S5eSkEAlG1rBHrdviU_dTQZe77cb}
+  - {n: 16, title: "dowel jig", file: "16 dowel jig.JPG", kind: image, drive: 1nTh5CnQEpKEoCtpU24oSoI6pZTlEAKFc}
+  - {n: 14, title: "stool jig", file: "14 stool jig.JPG", kind: image, drive: 1tZLX1Rf1ub4t7pVLsV8VAvKk1JvdRHsa}
+  - {n: 12, title: "bench underside", file: "12 bench underside.jpeg", kind: image, drive: 1FDt-S0xvWYGhhBzAA1ELBHAHH-SMCQZb}
+  - {n: 10, title: "bench", file: "10 bench.JPG", kind: image, drive: 1tlEhYIKFAc__HecUT1suJmkf5RFmAQOX}
+  - {n: 9, title: "tympod", file: "09 tympod.JPG", kind: image, drive: 1aAACm7HBHTaHRMJQnpsqemLiQrFeBj-C}
+  - {n: 8, title: "stand-up", file: "08 stand-up.jpg", kind: image, drive: 1w22vZb0hqMwzWftJhzpAGz8VE2ZO7G99}
+  - {n: 7, title: "contracture", file: "07 contracture.jpeg", kind: image, drive: 1Qrh5ehXB8KCA3wDdvtupy3iJVn2zvT8W}
+  - {n: 6, title: "coat rack", file: "06 coat rack.JPG", kind: image, drive: 13HoZkfk9EzT8oZImRVluuYd926728Y-s}
+  - {n: 5, title: "sonos", file: "05 sonos.JPG", kind: image, drive: 18otv9m2HkbCW5g2cybToVN8uE5RMHGEb}
+  - {n: 3, title: "with Everything", file: "3 with Everything.pdf", kind: pdf, drive: 1sJYmluqXugbf4IErR87V6Siuwcaj6wWG}
+  - {n: 0, title: "background", file: "00 background.pdf", kind: pdf, drive: 1OCAcfSeI6kwX5eviNEJrRLX5qxkDcMnl}
+writing:
+  - {n: 0, title: "king broca", file: "00 king broca.pdf", drive: 1sMhF3wX_OqzC0hiEv8XNrJOYK3qQTjzJ}
+  - {n: 1, title: "haircut", file: "01 haircut.pdf", drive: 1Qfqm4bfMhN9vHVjxb6tUICJyiMz0tpKg}
+  - {n: 2, title: "Bombardier", file: "02 Bombardier.pdf", drive: 1H9t8SLwB0nukG06sNgqacPR91goYCzSc}
+  - {n: 3, title: "freefall", file: "03 freefall.pdf", drive: 1okcThXSECj_RbSPdEFpdM4CHRukOi868}
+  - {n: 4, title: "monster", file: "04 monster.pdf", drive: 1S66-dCOT56TdNfyH3wmDjlx9xu-lOJ1L}
+  - {n: 4, title: "monster footnote", file: "04 monster footnote.pdf", drive: 1oTf-RQyZz0aW7YrAZcLdyGExPxMwt4nu}
+  - {n: 5, title: "Stammer Versus Verbal Apraxia", file: "05 Stammer Versus Verbal Apraxia.pdf", drive: 1C4Hpyor5jizrE8NQMnn8END8BDDLY_Qi}
+  - {n: 6, title: "squirrels", file: "06 squirrels.pdf", drive: 1BfVRLQ2ocOW92X897U21mHPrgwlC0XPE}
+  - {n: 7, title: "captain", file: "07 captain.pdf", drive: 1YmNKppdWr2SbuIHXxQsKzfK_dBnk337m}
+  - {n: 8, title: "prepost", file: "08 prepost.pdf", drive: 1BAenavzPATcQ8hPv0aBA19LBEida5_o3}
+  - {n: 9, title: "also-ran", file: "09 also-ran.pdf", drive: 1qEM87xFE6-8LMT3gtgwTDdfbJYCXtDJo}
+  - {n: 10, title: "quadrangle", file: "10 quadrangle.pdf", drive: 1N4C-yRdmu5aa374DVPhI5wUMu4r-ChTi}
+  - {n: 11, title: "Anasazi", file: "11 Anasazi.pdf", drive: 1W1xqsN_74eQC2n9ZUteqLu1e1CgR1jNb}
+  - {n: 12, title: "hologram", file: "12 hologram.pdf", drive: 1NlcmvaVkzso-z3Kf9uP7X9t2ei6XbUyb}
+  - {n: 13, title: "got to go", file: "13 got to go.pdf", drive: 189vt2IJt8x5t6hqwkcr9ZAyU8z5I3Vr1}
+  - {n: 14, title: "restaurant", file: "14 restaurant.pdf", drive: 1i_YKYUTZgo85qHaXsJbreyYPA71Kr8ha}
+  - {n: 15, title: "Walking the Arm", file: "15 Walking the Arm.pdf", drive: 1tgmbNRKoFsngaUx6J_vYYpnlbcJuZOe1}
+  - {n: 16, title: "judgment", file: "16 judgment.pdf", drive: 1P77TQtiURLsSjwOzeLWJexE3d_suVfP9}
+  - {n: 17, title: "total", file: "17 total.pdf", drive: 1J7bh5tc0A17iaof72KAVZb5bkXp6gyAe}
+  - {n: 18, title: "Model Kit", file: "18 Model Kit.pdf", drive: 1Q15g6juBIpLdOSRM6VDF4DFl-ODfdWfR}
+  - {n: 19, title: "prayer", file: "19 prayer.pdf", drive: 1k0Il_kZUJU_wOQgEPIMw2jTEQ5XYiaGi}
+  - {n: 20, title: "bear", file: "20 bear.pdf", drive: 1YDWfFZMYkwX33CZYmdEc8dSwJKewFFT6}
+  - {n: 21, title: "blue heron", file: "21 blue heron.pdf", drive: 1PttULJpXwclO1an_f39dtylpE5jauY8p}
+  - {n: 22, title: "monument square", file: "22 monument square.pdf", drive: 1egUXxGhonI3tfERxknfezB6lKoq-16Yg}
+  - {n: 23, title: "thunderstorm", file: "23 thunderstorm.pdf", drive: 1NWJd3zJEWyX0mw9zctYj0HhtAAeMns-X}
+  - {n: 24, title: "xmas", file: "24 xmas.pdf", drive: 1qHg7dOM0qzDssyhrdP5AlhEQ9lNe3YaS}

@@ -1,0 +1,83 @@
+/* Undrian: the original iWeb pages, laid out at their original positions and scaled to the window.
+   Below 700px wide, each page stacks into one column in reading order. */
+@font-face { font-family: 'URW Gothic'; src: url(fonts/URWGothic-Book.woff2) format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'URW Gothic'; src: url(fonts/URWGothic-BookOblique.woff2) format('woff2'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'URW Gothic'; src: url(fonts/URWGothic-Demi.woff2) format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'URW Gothic'; src: url(fonts/URWGothic-DemiOblique.woff2) format('woff2'); font-weight: 700; font-style: italic; font-display: swap; }
+
+html { background: #000; overflow-x: hidden; }
+body { overflow-x: hidden; }
+body {
+  margin: 0; color: #fff;
+  font-family: 'Century Gothic', CenturyGothic, 'URW Gothic', sans-serif;
+  background: linear-gradient(#868686, #464646 723px, #000 723px) no-repeat, #000;
+  -webkit-text-size-adjust: 100%;
+}
+a { color: inherit; }
+.page { max-width: 1000px; margin: 0 auto; }
+
+/* the original page, scaled */
+.canvas { position: relative; container-type: inline-size; aspect-ratio: 1000 / var(--H); }
+.canvas .e {
+  position: absolute; box-sizing: border-box;
+  left: calc(var(--x) * 100% / 1000); top: calc(var(--y) * 100% / var(--H));
+  width: calc(var(--w) * 100% / 1000); height: calc(var(--h) * 100% / var(--H));
+}
+.canvas .im img { display: block; width: 100%; height: 100%; }
+.canvas a.im:hover img { filter: brightness(1.08); }
+.canvas .t { overflow: visible; }
+.canvas .t p { margin: 0; font-size: calc(var(--fs, 12) * 100cqw / 1000); line-height: calc(var(--lh, 15) * 100cqw / 1000); }
+.canvas .t span { font-size: calc(var(--fs) * 100cqw / 1000); }
+.canvas .t span:not([style*="--fs"]) { font-size: inherit; }
+.canvas .t a { color: #9cf; }
+.canvas .embed iframe { width: 100%; height: 100%; border: 0; display: block; }
+
+/* footer navigation: the original buttons */
+.foot { display: flex; align-items: center; gap: 12px; padding: 9px 19px 14px; font-size: 11px; }
+.foot .home { position: relative; display: block; width: 41px; height: 35px; text-decoration: none; }
+.foot .home img { width: 41px; height: 35px; display: block; }
+.foot .home span { position: absolute; inset: 0; display: grid; place-items: center; text-shadow: 0 0 3px #000; }
+.foot .ftext { flex: 1; text-align: right; color: #ddd; padding-right: 60px; }
+.foot .btns { margin-left: auto; display: flex; gap: 11px; align-items: center; }
+.foot .b { display: inline-grid; place-items: center; min-width: 46px; height: 22px; padding: 0 2px; background: #8f8f8f; color: #fff; text-decoration: none; }
+.foot .b:hover { background: #a6a6a6; }
+.foot .b-prev, .foot .b-next { width: 38px; min-width: 38px; height: 33px; background: #8f8f8f; }
+.foot .b-prev { clip-path: polygon(0 50%, 100% 0, 100% 100%); padding-left: 10px; }
+.foot .b-next { clip-path: polygon(0 0, 100% 50%, 0 100%); padding-right: 10px; }
+
+/* simple pages (new work) */
+body.long { background: linear-gradient(#868686, #3c3c3c) no-repeat; min-height: 100vh; }
+html:has(body.long) { background: #3c3c3c; }
+.flow { padding: 24px 19px 10px; }
+.flow h1 { font-weight: 400; font-size: 24px; text-align: center; margin: 0 0 20px; }
+.flow h2 { font-weight: 400; font-size: 18px; margin: 34px 0 14px; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 22px 18px; }
+.gallery figure { margin: 0; text-align: center; font-size: 12px; }
+.gallery img, .gallery video { width: 100%; height: 220px; object-fit: contain; display: block; }
+.gallery figcaption { margin-top: 6px; }
+.gallery a { text-decoration: none; }
+.docs { columns: 2 220px; font-size: 13px; line-height: 1.9; padding: 0; list-style: none; }
+
+/* an image and its caption; only grouped on phones */
+.pair { display: contents; }
+
+/* phones: the page flows in reading order; small pictures sit side by side */
+@media (max-width: 700px) {
+  html { background: #3c3c3c; }
+  body { background: linear-gradient(#868686, #3c3c3c) no-repeat; min-height: 100vh; }
+  .canvas { aspect-ratio: auto; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 18px 14px; padding: 18px 14px; container-type: normal; }
+  .canvas .e { position: static; width: auto; height: auto; max-width: 100%; }
+  .canvas .line, .canvas .panel { display: none; }
+  .canvas > .im, .pair { width: min(100%, calc(var(--w) * 1px)); }
+  .canvas > .im img, .pair .im img { width: 100%; height: auto; }
+  .pair { display: block; }
+  .pair .im { display: block; width: 100%; }
+  .pair .cap { margin-top: 6px; }
+  .canvas > .t { flex-basis: 100%; }
+  .canvas .t p { font-size: calc(var(--fs, 12) * 1.25px); line-height: min(calc(var(--lh, 15) / var(--fs, 12)), 1.45); }
+  .canvas .t span[style*="--fs"] { font-size: calc(var(--fs) * 1.25px); }
+  .canvas .embed { width: 100%; }
+  .canvas .embed iframe { aspect-ratio: var(--w) / var(--h); height: auto; min-height: 70px; }
+  .foot { padding: 10px 14px 24px; flex-wrap: wrap; }
+  .foot .ftext { padding: 0; order: 3; flex-basis: 100%; text-align: center; }
+}
