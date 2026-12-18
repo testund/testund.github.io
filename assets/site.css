@@ -94,10 +94,10 @@ html:has(body.long) { background: #3c3c3c; }
   .canvas { aspect-ratio: auto; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 18px 14px; padding: 18px 14px; container-type: normal; }
   .canvas .e { position: static; width: auto; height: auto; max-width: 100%; }
   .canvas .line, .canvas .panel, .canvas .frame { display: none; }
-  .topbar-in { padding: 0 10px; gap: 8px; overflow-x: auto; }
-  .topbar .brand { font-size: 17px; }
-  .topbar .links { font-size: 12px; gap: 0; }
-  .topbar .links a { padding: 6px 7px; white-space: nowrap; }
+  .topbar-in { padding: 0 6px; justify-content: center; }
+  .topbar .brand { display: none; }
+  .topbar .links { margin: 0; font-size: 12.5px; gap: 0; }
+  .topbar .links a { padding: 6px 6px; white-space: nowrap; }
   .canvas > .im, .pair { width: min(100%, calc(var(--w) * 1px)); }
   .canvas > .im img, .pair .im img { width: 100%; height: auto; }
   .pair { display: block; }
